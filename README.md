@@ -58,7 +58,3 @@
  
 ---
  
-<p align="center">
-  <i>Let's build something useful.</i> → <a href="https://junhj.vercel.app">junhj.vercel.app</a>
-</p>
- 
