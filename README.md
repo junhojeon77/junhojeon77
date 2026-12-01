@@ -16,15 +16,7 @@
 - 🛠️ I work across the stack: TypeScript, React, Flutter, Node, Python, Java and AWS
 - 🤖 Lately I've been building agentic developer tools and LLM-powered services
 - 💡 I like finding simple solutions to complex problems
-### Recent experience
- 
-**Junior Software Developer (Contract) · Villen Technologies** · *Jun 2026 – Oct 2026 · Remote*
- 
-- Built an AI job-matching service that analyzes resumes, finds relevant listings and explains how well a candidate fits each role
-- Cut resume processing and matching time from **~3 minutes to ~3 seconds** by replacing sequential LLM calls with embedding-based semantic search and rule-based checks
-- Made LLM output reliable with Zod schema validation and automatic retries
-- Migrated 14 REST routes from Vercel to Firebase Cloud Functions, with CI/CD on GitHub Actions
-- Hardened the API with Secret Manager and Redis rate limiting, and added Sentry + Pino monitoring across 12 handlers
+
 ### Featured projects
  
 | Project | What it is | Stack |
